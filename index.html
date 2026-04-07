@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>RapidSMT — Desktop Pick &amp; Place for Modern Manufacturing</title>
+  <meta name="description"
+    content="RapidSMT is a precision desktop pick-and-place system with AI-powered vision, cloud fleet management, and smart inventory tracking. Build circuit boards on your desktop." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Catamaran:wght@700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#" class="nav__logo">Rapid<span>SMT</span></a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#features">RapidPlacer</a></li>
+        <li><a href="#specs">Accessories</a></li>
+        <li><a href="#software">Learn</a></li>
+        <li><a href="#faq">Support</a></li>
+        <li><a href="#contact" class="btn btn--sm">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="hero">
+    <div class="hero__bg">
+      <video class="hero__video" autoplay muted loop playsinline poster="/pricing-machine.svg">
+        <source src="/hero-video.mp4" type="video/mp4" />
+        <source src="/hero-video.webm" type="video/webm" />
+      </video>
+      <img src="/pricing-machine.svg" alt="RapidSMT pick-and-place machine" class="hero__fallback" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content container">
+
+      <h1 class="hero__title animate-in">
+        <span class="hero__title-static">Build Circuit Boards</span>
+        <span class="hero__title-accent" id="hero-cycling-text">On Your Desktop.</span>
+      </h1>
+      <p class="hero__subtitle animate-in">AI-powered vision. Smart inventory. Cloud fleet management.<br />Industrial-grade SMT assembly — right on your desk.</p>
+      <div class="hero__actions animate-in">
+        <a href="#contact" class="btn btn--primary">Request a Demo</a>
+        <a href="#" class="btn btn--ghost">See It In Action ▶</a>
+      </div>
+    </div>
+    <a href="#use-cases" class="hero__scroll-arrow" aria-label="Scroll down">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 12 15 18 9" />
+      </svg>
+    </a>
+  </header>
+
+  <!-- ===== USE CASES ===== -->
+  <section class="use-cases" id="use-cases">
+    <div class="use-cases__grid">
+      <div class="use-case-card animate-in">
+        <img src="/usecase-prototyping.png" alt="Engineer prototyping at a workbench" class="use-case-card__bg" />
+        <div class="use-case-card__overlay"></div>
+        <div class="use-case-card__content">
+          <h3>Prototyping</h3>
+          <p>Quickly iterate on designs and keep intellectual property in house. Saving time and money.</p>
+        </div>
+      </div>
+      <div class="use-case-card animate-in">
+        <img src="/usecase-manufacturing.png" alt="Small-batch manufacturing environment" class="use-case-card__bg" />
+        <div class="use-case-card__overlay"></div>
+        <div class="use-case-card__content">
+          <h3>Manufacturing</h3>
+          <p>Reduce lead times and improve quality control by bringing manufacturing in house.</p>
+        </div>
+      </div>
+      <div class="use-case-card animate-in">
+        <img src="/usecase-education.png" alt="Students in an electronics lab" class="use-case-card__bg" />
+        <div class="use-case-card__overlay"></div>
+        <div class="use-case-card__content">
+          <h3>Education</h3>
+          <p>Give students access to learn industrial equipment in the classroom.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="pricing__layout">
+        <div class="pricing__text">
+          <h2 class="pricing__title animate-in">Own your production.<br />Prototype to product.</h2>
+          <div class="pricing__price animate-in">
+            <span class="pricing__label">Starting at</span>
+            <span class="pricing__amount">$5,999</span>
+          </div>
+          <p class="pricing__desc animate-in">The first pick and place machine in a compact package that has all the
+            bells and whistles of an industrial grade SMT machine at an affordable price.</p>
+          <div class="pricing__actions animate-in">
+            <a href="#features" class="btn btn--ghost">Learn More</a>
+            <a href="#contact" class="btn btn--primary">Buy Now</a>
+          </div>
+        </div>
+        <div class="pricing__image animate-in">
+          <img src="/pricing-machine.svg" alt="RapidPlacer pick-and-place machine on a workshop desk" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features" id="features">
+    <div class="container">
+      <p class="section-eyebrow animate-in">Capabilities</p>
+      <h2 class="section-title animate-in">Everything You Need to Ship</h2>
+      <div class="features__grid">
+
+        <div class="feature-card animate-in">
+          <div class="feature-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-green)" stroke-width="1.5">
+              <circle cx="12" cy="12" r="3" />
+              <path
+                d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" />
+            </svg>
+          </div>
+          <h3>AI-Powered Vision</h3>
+          <p>Sub-pixel component detection with automated calibration. Fiducial recognition, rotation correction, and
+            nozzle centering — all driven by tuned vision pipelines.</p>
+        </div>
+
+        <div class="feature-card animate-in">
+          <div class="feature-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <path d="M8 21h8M12 17v4" />
+            </svg>
+          </div>
+          <h3>Cloud Fleet Management</h3>
+          <p>Monitor every machine in your fleet from one dashboard. Real-time status, temperature charts, OTA updates,
+            and remote macro execution — no VPN required.</p>
+        </div>
+
+        <div class="feature-card animate-in">
+          <div class="feature-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-yellow)"
+              stroke-width="1.5">
+              <path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z" />
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+            </svg>
+          </div>
+          <h3>Smart Inventory</h3>
+          <p>Track every reel, tray, and tube. PO import with intelligent supplier mapping, QR labeling, shelf-life
+            tracking, and automatic default solder paste selection.</p>
+        </div>
+
+        <div class="feature-card animate-in">
+          <div class="feature-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-green)" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5z" />
+              <path d="M2 17l10 5 10-5" />
+              <path d="M2 12l10 5 10-5" />
+            </svg>
+          </div>
+          <h3>Design Analytics</h3>
+          <p>Upload your BOM and placement files to get instant manufacturing readiness scores, side-balance analysis,
+            and stock gap reports before running a single job.</p>
+        </div>
+
+        <div class="feature-card animate-in">
+          <div class="feature-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="1.5">
+              <path
+                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+            </svg>
+          </div>
+          <h3>Automated Calibration</h3>
+          <p>One-click lens distortion, affine mapping, and nozzle offset calibration. Scorecard grading tells you
+            exactly when your machine is production-ready.</p>
+        </div>
+
+        <div class="feature-card animate-in">
+          <div class="feature-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-yellow)"
+              stroke-width="1.5">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
+          </div>
+          <h3>Job Management</h3>
+          <p>Load a design, assign feeders, run placement. Real-time progress tracking with error recovery,
+            camera-guided fiducial alignment, and post-placement reports.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CUSTOMER TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <p class="section-eyebrow">What Our Customers Say</p>
+      <h2 class="section-title">Trusted by engineers<br />around the world.</h2>
+      <div class="testimonials__grid">
+        <div class="testimonial-card animate-in">
+          <p class="testimonial-card__quote">"RapidSMT cut our prototyping turnaround from 2 weeks to 2 days. The
+            AI-powered vision system nails placement every time."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">JM</div>
+            <div>
+              <div class="testimonial-card__name">James Mitchell</div>
+              <div class="testimonial-card__role">Hardware Lead, Volta Robotics</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card animate-in">
+          <p class="testimonial-card__quote">"We replaced a $45K machine with the RapidPlacer. Same accuracy, fraction
+            of the cost. The inventory tracking alone saves us hours every week."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">SL</div>
+            <div>
+              <div class="testimonial-card__name">Sarah Lin</div>
+              <div class="testimonial-card__role">CEO, NeonCircuit Labs</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card animate-in">
+          <p class="testimonial-card__quote">"My students can now learn SMT assembly hands-on. The software is intuitive
+            enough for beginners but powerful enough for production work."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">DP</div>
+            <div>
+              <div class="testimonial-card__name">Dr. David Park</div>
+              <div class="testimonial-card__role">Professor, MIT ECE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMMERSIVE SOFTWARE SHOWCASE ===== -->
+
+  <div class="software-showcase-gradient">
+
+    <!-- Block 1: Say goodbye to repetitive tasks -->
+    <section class="immersive-section immersive-section--overlap" id="software">
+      <div class="immersive-section__inner">
+        <div class="immersive-section__text animate-in">
+          <h2 class="immersive-section__heading">Say goodbye to<br />repetitive tasks</h2>
+          <p class="immersive-section__body">Our AI enabled app saves your work so the next time you produce a new
+            board,
+            it will automatically set up the job.</p>
+          <a href="#contact" class="immersive-section__cta">LEARN MORE</a>
+        </div>
+        <div class="immersive-section__media animate-in">
+          <!-- App video -->
+          <div class="app-screenshot-wrapper" id="app-widget">
+            <video autoplay muted loop playsinline class="app-screenshot-wrapper__img">
+              <source src="/app-video.mov" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Block 2: Inventory tracking -->
+    <section class="immersive-section immersive-section--alt">
+      <div class="immersive-section__inner">
+        <div class="immersive-section__text animate-in">
+          <h2 class="immersive-section__heading">Inventory tracking</h2>
+          <p class="immersive-section__body">Every board produced has traceability from purchase to placement so
+            you
+            never have to guess your costs or your supply levels.</p>
+          <a href="#contact" class="immersive-section__cta">LEARN MORE</a>
+        </div>
+        <div class="immersive-section__media animate-in">
+          <div class="app-screenshot-wrapper">
+            <img src="/inventory-screenshot.png" alt="RapidSMT inventory and purchase order tracking"
+              class="app-screenshot-wrapper__img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div> <!-- end software-showcase-gradient -->
+
+  <!-- Block 3: AI copilot -->
+  <section class="immersive-section">
+    <div class="immersive-section__inner">
+      <div class="immersive-section__text animate-in">
+        <h2 class="immersive-section__heading">AI copilot does it faster.</h2>
+        <p class="immersive-section__body">Populating boards with an AI copilot helps you optimize your job setup so you
+          can manufacture faster with no mistakes.</p>
+        <p class="immersive-section__body immersive-section__body--secondary">Fake part inspection, AOI, part
+          replacements and more!</p>
+        <a href="#contact" class="immersive-section__cta">LEARN MORE</a>
+      </div>
+      <div class="immersive-section__media animate-in">
+        <div class="immersive-section__screenshot-stack">
+          <img src="/dashboard-mockup.png" alt="AI copilot interface" class="immersive-section__screenshot" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Block 4: Production mode -->
+  <section class="immersive-section immersive-section--alt">
+    <div class="immersive-section__inner">
+      <div class="immersive-section__text animate-in">
+        <h2 class="immersive-section__heading">Production mode.</h2>
+        <p class="immersive-section__body">With fleet control you can manage multiple production lines and scheduling at
+          your fingertips. Production lines are flexible so you can reorganize machines once a job is done and start a
+          new one.</p>
+        <a href="#contact" class="immersive-section__cta">LEARN MORE</a>
+      </div>
+      <div class="immersive-section__media animate-in">
+        <div class="immersive-section__screenshot-stack">
+          <img src="/dashboard-mockup.png" alt="Production mode fleet overview" class="immersive-section__screenshot" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ===== SPECS ===== -->
+  <section class="specs" id="specs">
+    <div class="container">
+      <p class="section-eyebrow animate-in">Technical Specifications</p>
+      <h2 class="section-title animate-in">Built for Precision</h2>
+      <div class="specs__grid">
+        <div class="spec-card animate-in">
+          <span class="spec-card__value">300 × 300</span>
+          <span class="spec-card__label">mm Work Area</span>
+        </div>
+        <div class="spec-card animate-in">
+          <span class="spec-card__value">±0.05</span>
+          <span class="spec-card__label">mm Placement Accuracy</span>
+        </div>
+        <div class="spec-card animate-in">
+          <span class="spec-card__value">2,500+</span>
+          <span class="spec-card__label">Components / Hour</span>
+        </div>
+        <div class="spec-card animate-in">
+          <span class="spec-card__value">64</span>
+          <span class="spec-card__label">Feeder Slots</span>
+        </div>
+        <div class="spec-card animate-in">
+          <span class="spec-card__value">Dual</span>
+          <span class="spec-card__label">Up + Down Cameras</span>
+        </div>
+        <div class="spec-card animate-in">
+          <span class="spec-card__value">CM5</span>
+          <span class="spec-card__label">Raspberry Pi Compute Module</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTEGRATIONS ===== -->
+  <section class="integrations" id="integrations">
+    <div class="container">
+      <p class="section-eyebrow animate-in" style="text-align:center;">Integrations</p>
+      <p class="integrations__subtitle animate-in">Integrate with third party services for all steps of the process —
+        from procurement, tasking to accounting and shipping.</p>
+      <div class="integrations__logos animate-in">
+        <span class="integrations__logo">Etsy</span>
+        <span class="integrations__logo">eBay</span>
+        <span class="integrations__logo">WooCommerce</span>
+        <span class="integrations__logo">ShipStation</span>
+        <span class="integrations__logo">Xero</span>
+        <span class="integrations__logo">Tindie</span>
+        <span class="integrations__logo">Amazon</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq" id="faq">
+    <div class="container container--narrow">
+      <p class="section-eyebrow animate-in">FAQ</p>
+      <h2 class="section-title animate-in">Common Questions</h2>
+
+      <div class="accordion animate-in">
+        <button class="accordion__trigger" aria-expanded="false">
+          Is a constant internet connection required?
+          <span class="accordion__icon">+</span>
+        </button>
+        <div class="accordion__content">
+          <p>No. The cloud prepares and processes jobs — similar to how a 3D printer slicer works. Once a job is loaded
+            onto the machine, it runs fully offline. A constant connection is recommended for real-time inventory
+            tracking and alert notifications.</p>
+        </div>
+      </div>
+
+      <div class="accordion animate-in">
+        <button class="accordion__trigger" aria-expanded="false">
+          Are my project uploads private?
+          <span class="accordion__icon">+</span>
+        </button>
+        <div class="accordion__content">
+          <p>Yes. RapidSMT has no access to your PCB traces or layers. We only process BOM data, board dimensions, and
+            placement coordinates — the minimum needed for pick-and-place operation.</p>
+        </div>
+      </div>
+
+      <div class="accordion animate-in">
+        <button class="accordion__trigger" aria-expanded="false">
+          What does the AI copilot learn?
+          <span class="accordion__icon">+</span>
+        </button>
+        <div class="accordion__content">
+          <p>The copilot retains per-component placement settings: height, size, weight, and feed speeds. This data may
+            be used anonymously to recommend optimal settings to other customers working with similar components.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta" id="contact">
+    <div class="container container--narrow">
+      <h2 class="cta__title animate-in">Ready to Automate<br />Your Assembly?</h2>
+      <p class="cta__subtitle animate-in">Get in touch to schedule a demo or request a quote.</p>
+      <form class="cta__form animate-in"
+        onsubmit="event.preventDefault(); alert('Thank you! We will be in touch soon.');">
+        <input type="email" class="cta__input" placeholder="your@email.com" required />
+        <button type="submit" class="btn btn--primary">Request Demo</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__logo">Rapid<span>SMT</span></span>
+        <p class="footer__copy">&copy; 2026 RapidSMT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
