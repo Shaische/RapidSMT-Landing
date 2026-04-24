@@ -125,6 +125,104 @@
     </div>
   </section>
 
+  <!-- ===== ENGINEERING DRAWING ===== -->
+  <section class="eng-drawing" id="hardware">
+    <div class="eng-drawing__header">
+      <p class="section-eyebrow animate-in">RapidPlacer Head</p>
+      <h2 class="section-title animate-in">Precision-Engineered, Inside &amp; Out</h2>
+    </div>
+
+    <div class="eng-drawing__stage animate-in">
+      <!-- Corner registration marks -->
+      <div class="eng-corner eng-corner--tl"></div>
+      <div class="eng-corner eng-corner--tr"></div>
+      <div class="eng-corner eng-corner--bl"></div>
+      <div class="eng-corner eng-corner--br"></div>
+
+      <!-- Title block -->
+      <div class="eng-titleblock">
+        <span class="eng-titleblock__label">DWG NO.</span>
+        <span class="eng-titleblock__value">RP-HEAD-001</span>
+        <span class="eng-titleblock__label">REV</span>
+        <span class="eng-titleblock__value">A</span>
+        <span class="eng-titleblock__label">SCALE</span>
+        <span class="eng-titleblock__value">1:1</span>
+      </div>
+
+      <!-- 3-column diagram: [left labels] [image] [right labels] -->
+      <div class="eng-diagram">
+
+        <!-- Left callouts: text → num → line → dot → (image) -->
+        <div class="eng-col eng-col--left">
+          <div class="eng-callout" style="--delay:0.05s">
+            <div class="eng-callout__text">
+              <div class="eng-callout__title">Downward Camera</div>
+              <div class="eng-callout__desc">12 MP · sub-pixel fiducial detection</div>
+            </div>
+            <div class="eng-callout__num">2</div>
+            <div class="eng-callout__line"></div>
+            <div class="eng-callout__dot"></div>
+          </div>
+          <div class="eng-callout" style="--delay:0.15s">
+            <div class="eng-callout__text">
+              <div class="eng-callout__title">Vacuum Pressure Line</div>
+              <div class="eng-callout__desc">Integrated pump · 80 kPa max · part-detect sensor</div>
+            </div>
+            <div class="eng-callout__num">3</div>
+            <div class="eng-callout__line"></div>
+            <div class="eng-callout__dot"></div>
+          </div>
+          <div class="eng-callout" style="--delay:0.25s">
+            <div class="eng-callout__text">
+              <div class="eng-callout__title">Dual Nozzle System</div>
+              <div class="eng-callout__desc">Independent Z-axis · 0.4 mm &amp; 0.8 mm tips</div>
+            </div>
+            <div class="eng-callout__num">1</div>
+            <div class="eng-callout__line"></div>
+            <div class="eng-callout__dot"></div>
+          </div>
+        </div>
+
+        <!-- Center image -->
+        <div class="eng-diagram__center">
+          <img src="/head.png" alt="RapidPlacer placement head" class="eng-diagram__img" />
+        </div>
+
+        <!-- Right callouts: (image) → dot → line → num → text -->
+        <div class="eng-col eng-col--right">
+          <div class="eng-callout" style="--delay:0.05s">
+            <div class="eng-callout__dot"></div>
+            <div class="eng-callout__line"></div>
+            <div class="eng-callout__num">6</div>
+            <div class="eng-callout__text">
+              <div class="eng-callout__title">Quick-Release Mount</div>
+              <div class="eng-callout__desc">Magnetic kinematic coupling · tool-change head</div>
+            </div>
+          </div>
+          <div class="eng-callout" style="--delay:0.15s">
+            <div class="eng-callout__dot"></div>
+            <div class="eng-callout__line"></div>
+            <div class="eng-callout__num">4</div>
+            <div class="eng-callout__text">
+              <div class="eng-callout__title">Raspberry Pi CM5</div>
+              <div class="eng-callout__desc">Quad-core · 8 GB RAM · onboard eMMC</div>
+            </div>
+          </div>
+          <div class="eng-callout" style="--delay:0.25s">
+            <div class="eng-callout__dot"></div>
+            <div class="eng-callout__line"></div>
+            <div class="eng-callout__num">5</div>
+            <div class="eng-callout__text">
+              <div class="eng-callout__title">Stepper Motor Drive</div>
+              <div class="eng-callout__desc">TMC2209 · stealthChop · 256 microstep</div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end eng-diagram -->
+    </div><!-- end stage -->
+  </section>
+
   <!-- ===== FEATURES ===== -->
   <section class="features" id="features">
     <div class="container">
